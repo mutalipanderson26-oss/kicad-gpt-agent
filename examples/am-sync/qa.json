@@ -1,0 +1,556 @@
+{
+  "source": "design.kicad_sch",
+  "schematic_sha256": "f7437f4e99f618c154777af4fc3f6dacfa753bacd3e507847094c66c855bf20f",
+  "kicad_version": "9.0.7",
+  "topology": {
+    "matches_all_11_named_nets_and_52_specified_pins": true,
+    "per_net": {
+      "MSG_BIASED": {
+        "expected": [
+          "J1.1",
+          "U1.1"
+        ],
+        "actual": [
+          "J1.1",
+          "U1.1"
+        ],
+        "passed": true
+      },
+      "CARRIER": {
+        "expected": [
+          "J4.1",
+          "U1.3"
+        ],
+        "actual": [
+          "J4.1",
+          "U1.3"
+        ],
+        "passed": true
+      },
+      "AM": {
+        "expected": [
+          "U1.7",
+          "U2.1"
+        ],
+        "actual": [
+          "U1.7",
+          "U2.1"
+        ],
+        "passed": true
+      },
+      "LO": {
+        "expected": [
+          "J2.1",
+          "U2.3"
+        ],
+        "actual": [
+          "J2.1",
+          "U2.3"
+        ],
+        "passed": true
+      },
+      "MIX": {
+        "expected": [
+          "R1.1",
+          "U2.7"
+        ],
+        "actual": [
+          "R1.1",
+          "U2.7"
+        ],
+        "passed": true
+      },
+      "FILTER_1": {
+        "expected": [
+          "C1.1",
+          "R1.2",
+          "R2.1"
+        ],
+        "actual": [
+          "C1.1",
+          "R1.2",
+          "R2.1"
+        ],
+        "passed": true
+      },
+      "FILTER_2": {
+        "expected": [
+          "C2.1",
+          "R2.2",
+          "U3.3"
+        ],
+        "actual": [
+          "C2.1",
+          "R2.2",
+          "U3.3"
+        ],
+        "passed": true
+      },
+      "AUDIO_OUT": {
+        "expected": [
+          "C1.2",
+          "J3.1",
+          "U3.2",
+          "U3.6"
+        ],
+        "actual": [
+          "C1.2",
+          "J3.1",
+          "U3.2",
+          "U3.6"
+        ],
+        "passed": true
+      },
+      "VCC15": {
+        "expected": [
+          "C3.1",
+          "C5.1",
+          "C7.1",
+          "J5.1",
+          "U1.8",
+          "U2.8",
+          "U3.7"
+        ],
+        "actual": [
+          "C3.1",
+          "C5.1",
+          "C7.1",
+          "J5.1",
+          "U1.8",
+          "U2.8",
+          "U3.7"
+        ],
+        "passed": true
+      },
+      "VEE15": {
+        "expected": [
+          "C4.1",
+          "C6.1",
+          "C8.1",
+          "J5.3",
+          "U1.5",
+          "U2.5",
+          "U3.4"
+        ],
+        "actual": [
+          "C4.1",
+          "C6.1",
+          "C8.1",
+          "J5.3",
+          "U1.5",
+          "U2.5",
+          "U3.4"
+        ],
+        "passed": true
+      },
+      "GND": {
+        "expected": [
+          "C2.2",
+          "C3.2",
+          "C4.2",
+          "C5.2",
+          "C6.2",
+          "C7.2",
+          "C8.2",
+          "J1.2",
+          "J2.2",
+          "J3.2",
+          "J4.2",
+          "J5.2",
+          "U1.2",
+          "U1.4",
+          "U1.6",
+          "U2.2",
+          "U2.4",
+          "U2.6"
+        ],
+        "actual": [
+          "C2.2",
+          "C3.2",
+          "C4.2",
+          "C5.2",
+          "C6.2",
+          "C7.2",
+          "C8.2",
+          "J1.2",
+          "J2.2",
+          "J3.2",
+          "J4.2",
+          "J5.2",
+          "U1.2",
+          "U1.4",
+          "U1.6",
+          "U2.2",
+          "U2.4",
+          "U2.6"
+        ],
+        "passed": true
+      }
+    },
+    "physical_extra_singletons_are_expected_OP07_pins_only": true,
+    "extra_XML_nets": {
+      "unconnected-(U3-NC-Pad5)": [
+        {
+          "ref": "U3",
+          "pin": "5",
+          "pinfunction": "NC",
+          "pintype": "no_connect"
+        }
+      ],
+      "unconnected-(U3-VOS-Pad1)": [
+        {
+          "ref": "U3",
+          "pin": "1",
+          "pinfunction": "VOS",
+          "pintype": "input+no_connect"
+        }
+      ],
+      "unconnected-(U3-VOS-Pad8)": [
+        {
+          "ref": "U3",
+          "pin": "8",
+          "pinfunction": "VOS",
+          "pintype": "input+no_connect"
+        }
+      ]
+    },
+    "total_XML_nets": 14,
+    "total_XML_physical_pin_records": 55
+  },
+  "component_identity": {
+    "count": 18,
+    "matches_input_plan_refs_libids_values_footprints": true,
+    "actual": {
+      "C1": [
+        "Device:C",
+        "10n",
+        ""
+      ],
+      "C2": [
+        "Device:C",
+        "10n",
+        ""
+      ],
+      "C3": [
+        "Device:C",
+        "100n",
+        ""
+      ],
+      "C4": [
+        "Device:C",
+        "100n",
+        ""
+      ],
+      "C5": [
+        "Device:C",
+        "100n",
+        ""
+      ],
+      "C6": [
+        "Device:C",
+        "100n",
+        ""
+      ],
+      "C7": [
+        "Device:C",
+        "100n",
+        ""
+      ],
+      "C8": [
+        "Device:C",
+        "100n",
+        ""
+      ],
+      "J1": [
+        "Connector_Generic:Conn_01x02",
+        "MSG_BIASED",
+        ""
+      ],
+      "J2": [
+        "Connector_Generic:Conn_01x02",
+        "LO",
+        ""
+      ],
+      "J3": [
+        "Connector_Generic:Conn_01x02",
+        "AUDIO_OUT",
+        ""
+      ],
+      "J4": [
+        "Connector_Generic:Conn_01x02",
+        "CARRIER",
+        ""
+      ],
+      "J5": [
+        "Connector_Generic:Conn_01x03",
+        "+15V_GND_-15V",
+        ""
+      ],
+      "R1": [
+        "Device:R",
+        "3.3k",
+        ""
+      ],
+      "R2": [
+        "Device:R",
+        "3.3k",
+        ""
+      ],
+      "U1": [
+        "ProjectCustom:AD633JN",
+        "AD633JN",
+        ""
+      ],
+      "U2": [
+        "ProjectCustom:AD633JN",
+        "AD633JN",
+        ""
+      ],
+      "U3": [
+        "Amplifier_Operational:OP07",
+        "OP07",
+        ""
+      ]
+    }
+  },
+  "erc": {
+    "default_rules": true,
+    "project_overrides": {},
+    "exit_code": 5,
+    "default_report": "erc.rpt",
+    "by_severity": {
+      "error": 2
+    },
+    "violations": [
+      {
+        "description": "输入电源引脚不受任何输出电源引脚驱动",
+        "severity": "error",
+        "type": "power_pin_not_driven",
+        "items": [
+          "Symbol U1 引脚 8 [VS_PLUS, Power input, Line]"
+        ]
+      },
+      {
+        "description": "输入电源引脚不受任何输出电源引脚驱动",
+        "severity": "error",
+        "type": "power_pin_not_driven",
+        "items": [
+          "Symbol U1 引脚 5 [VS_MINUS, Power input, Line]"
+        ]
+      }
+    ],
+    "all_severities_total": 2,
+    "all_severities_by_type": {
+      "power_pin_not_driven": 2
+    }
+  },
+  "first_wire_segment_axis_diagnostic": {
+    "wired_pins": 52,
+    "non_axis": [],
+    "label_or_nc": 2,
+    "other_unwired": [],
+    "skipped_symbols": []
+  },
+  "placement": [
+    {
+      "kind": "delta_x",
+      "from": "U1:1",
+      "to": "U2:1",
+      "min_mm": 25.4,
+      "label": "调制 → 乘法检波",
+      "actual_mm": 58.42,
+      "passed": true
+    },
+    {
+      "kind": "delta_x",
+      "from": "U2:1",
+      "to": "U3:1",
+      "min_mm": 25.4,
+      "label": "乘法检波 → 低通",
+      "actual_mm": 102.87,
+      "passed": true
+    },
+    {
+      "kind": "delta_y",
+      "from": "U2:1",
+      "to": "U3:1",
+      "min_mm": -6.35,
+      "max_mm": 6.35,
+      "label": "主信号同一横带",
+      "actual_mm": -5.08,
+      "passed": true
+    },
+    {
+      "kind": "delta_y",
+      "from": "U2:1",
+      "to": "J2:1",
+      "min_mm": 12.7,
+      "label": "本振在下方支路",
+      "actual_mm": 25.4,
+      "passed": true
+    },
+    {
+      "kind": "delta_x",
+      "from": "U3:1",
+      "to": "J3:1",
+      "min_mm": 12.7,
+      "label": "低通 → 输出端",
+      "actual_mm": 55.88,
+      "passed": true
+    }
+  ],
+  "drawing_element_counts": {
+    "wire": 86,
+    "junction": 16,
+    "global_label": 28,
+    "label": 0,
+    "no_connect": 2,
+    "text": 7
+  },
+  "visible_net_labels_by_name": {
+    "AM": 1,
+    "AUDIO_OUT": 1,
+    "CARRIER": 1,
+    "FILTER_1": 1,
+    "FILTER_2": 1,
+    "GND": 12,
+    "LO": 1,
+    "MIX": 1,
+    "MSG_BIASED": 1,
+    "VCC15": 4,
+    "VEE15": 4
+  },
+  "connected_by_drawn_wires_without_using_labels": {
+    "MSG_BIASED": [
+      [
+        "J1.1",
+        "U1.1"
+      ]
+    ],
+    "CARRIER": [
+      [
+        "J4.1",
+        "U1.3"
+      ]
+    ],
+    "AM": [
+      [
+        "U1.7",
+        "U2.1"
+      ]
+    ],
+    "LO": [
+      [
+        "J2.1",
+        "U2.3"
+      ]
+    ],
+    "MIX": [
+      [
+        "R1.1",
+        "U2.7"
+      ]
+    ],
+    "FILTER_1": [
+      [
+        "C1.1",
+        "R1.2",
+        "R2.1"
+      ]
+    ],
+    "FILTER_2": [
+      [
+        "C2.1",
+        "R2.2",
+        "U3.3"
+      ]
+    ],
+    "AUDIO_OUT": [
+      [
+        "C1.2",
+        "J3.1",
+        "U3.2",
+        "U3.6"
+      ]
+    ],
+    "VCC15": [
+      [
+        "C3.1",
+        "C5.1",
+        "C7.1",
+        "J5.1"
+      ],
+      [
+        "U1.8"
+      ],
+      [
+        "U2.8"
+      ],
+      [
+        "U3.7"
+      ]
+    ],
+    "VEE15": [
+      [
+        "C4.1",
+        "C6.1",
+        "C8.1",
+        "J5.3"
+      ],
+      [
+        "U1.5"
+      ],
+      [
+        "U2.5"
+      ],
+      [
+        "U3.4"
+      ]
+    ],
+    "GND": [
+      [
+        "C2.2"
+      ],
+      [
+        "C3.2",
+        "C4.2",
+        "C5.2",
+        "C6.2",
+        "C7.2",
+        "C8.2",
+        "J5.2"
+      ],
+      [
+        "J1.2"
+      ],
+      [
+        "J2.2"
+      ],
+      [
+        "J3.2"
+      ],
+      [
+        "J4.2"
+      ],
+      [
+        "U1.2"
+      ],
+      [
+        "U1.4"
+      ],
+      [
+        "U1.6"
+      ],
+      [
+        "U2.2"
+      ],
+      [
+        "U2.4"
+      ],
+      [
+        "U2.6"
+      ]
+    ]
+  },
+  "custom_symbol_uri": "${KIPRJMOD}/ProjectCustom.kicad_sym"
+}

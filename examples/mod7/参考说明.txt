@@ -1,0 +1,33 @@
+同步模 7 计数器（74HC161）
+
+在 KiCad 中打开 mod7_reference.kicad_pro，再打开同名原理图。Mod7Reference.kicad_sym 与 sym-lib-table 需和原理图保存在同一目录。mod7_reference.png 沿用独立参考工程中的预览图。公开副本去除了图片文件中的软件和时间信息，保留了原有像素。
+
+J1 提供 EN、CLK、低有效异步复位 RESET_N 和地。J2 提供 Q0、Q1、Q2 和地，J3 接 3.3 V 和地。RESET_N 为高时，每个时钟上升沿在 EN 为高时前进一步，6 回到 0。EN 为低时保持合法状态。内部状态 7 至 15 在下一上升沿回到 0。RESET_N 为低时异步清零。
+
+mod7-golden-plan.json 给出独立的引脚分组。mod7-expected.json 另列器件型号、器件值、命名网络和 U1.15 的明确不连接标记。本机以 KiCad 9.0.7 从此原理图重新导出网表，核对了 13 个器件和 56 个物理引脚记录，ERC 为 0 错误、0 警告。256 个布尔状态转换覆盖全部 16 个内部状态、EN、RESET_N 和前后时钟电平。传播延时、建立保持时间和实物工作情况仍需另外验证。
+
+符号来源及许可
+
+U1 的本地符号 Mod7Reference:74HC161 基于 KiCad Libraries 贡献者制作的 74xx:74LS161 引脚几何，改用 TI HC161 的引脚名、器件标识和数据手册。随工程单独分发的适配符号库 Mod7Reference.kicad_sym 沿用上游的 CC BY-SA 4.0 及 KiCad Libraries 电子设计例外。原理图还使用了 KiCad 标准库中的 74AHC1G02、74AHC1G08、74AHC1G32、Conn_01x02、Conn_01x04、C、+3V3、GND 和 PWR_FLAG 符号。
+
+原始标准符号库由 KiCad Libraries 社区贡献，无担保。KiCad 的例外条款免除使用这些库制作的电子设计及其输出文件的 CC BY-SA 第 3 条义务。独立再分发原始或修改后的符号库时，需保留上游署名和适用的许可条件。
+
+KiCad Libraries 许可及例外（9.0.7）
+https://gitlab.com/kicad/libraries/kicad-symbols/-/blob/9.0.7/LICENSE.md
+Creative Commons Attribution-ShareAlike 4.0 International
+https://creativecommons.org/licenses/by-sa/4.0/
+KiCad 库许可说明
+https://www.kicad.org/libraries/license/
+Texas Instruments SN74HC161 数据手册
+https://www.ti.com/lit/ds/symlink/sn74hc161.pdf
+
+本机复核命令
+
+在本目录运行，需 Python 3 和可执行的 kicad-cli。
+
+    kicad-cli sch export netlist --format kicadxml -o mod7_reference.xml mod7_reference.kicad_sch
+    python check_reference_netlist.py mod7_reference.xml
+    python verify_mod7.py mod7_reference.xml
+    kicad-cli sch erc --exit-code-violations -o mod7_reference.erc.rpt mod7_reference.kicad_sch
+
+check_reference_netlist.py 按本目录 mod7-expected.json 核对器件和逐针接线，并检查 U1.15 的功能 RCO、输出类型和明确的 NC 标志。该检查能识别从参考图上意外删除 NC 标记的情况。verify_mod7.py 读取同一份新导出的 XML，验算 256 种状态转换。

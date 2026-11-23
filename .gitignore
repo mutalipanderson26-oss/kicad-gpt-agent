@@ -1,0 +1,25 @@
+# Runtime credentials and local configuration
+.env
+.env.*
+*.pem
+*.key
+*.p12
+credentials*.json
+secrets*.json
+key.json
+api_key.txt
+
+# Local runs, interpreter environments and caches
+runs/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.log
+
+# KiCad user preferences, locks and backups
+*.kicad_prl
+*.lck
+*-backups/
+_autosave-*
+fp-info-cache

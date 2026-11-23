@@ -1,0 +1,23 @@
+(kicad_symbol_lib (version 20241209) (generator "kicad_agent")
+  (symbol "AD633JN"
+    (pin_names (offset 1.016)) (in_bom yes) (on_board yes)
+    (property "Reference" "U" (at 6.35 15.24 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "AD633JN" (at 6.35 17.78 0) (effects (font (size 1.27 1.27))))
+    (symbol "AD633JN_0_1" (rectangle
+      (start -10.16 12.70) (end 10.16 -12.70)
+      (stroke (width 0.254) (type default)) (fill (type background)))
+      (polyline (pts (xy 2.54 0) (xy 6.35 3.81)) (stroke (width 0.38) (type default)) (fill (type none)))
+      (polyline (pts (xy 2.54 3.81) (xy 6.35 0)) (stroke (width 0.38) (type default)) (fill (type none)))
+    )
+    (symbol "AD633JN_1_1"
+      (pin input line (at -15.24 7.62 0) (length 5.08) (name "X1" (effects (font (size 1.4 1.4)))) (number "1" (effects (font (size 1.27 1.27)))))
+      (pin input line (at -15.24 2.54 0) (length 5.08) (name "X2" (effects (font (size 1.4 1.4)))) (number "2" (effects (font (size 1.27 1.27)))))
+      (pin input line (at -15.24 -2.54 0) (length 5.08) (name "Y1" (effects (font (size 1.4 1.4)))) (number "3" (effects (font (size 1.27 1.27)))))
+      (pin input line (at -15.24 -7.62 0) (length 5.08) (name "Y2" (effects (font (size 1.4 1.4)))) (number "4" (effects (font (size 1.27 1.27)))))
+      (pin power_in line (at -2.54 -17.78 90) (length 5.08) (name "VS_MINUS" (effects (font (size 1.4 1.4)))) (number "5" (effects (font (size 1.27 1.27)))))
+      (pin input line (at 5.08 -17.78 90) (length 5.08) (name "Z" (effects (font (size 1.4 1.4)))) (number "6" (effects (font (size 1.27 1.27)))))
+      (pin output line (at 15.24 7.62 180) (length 5.08) (name "W" (effects (font (size 1.4 1.4)))) (number "7" (effects (font (size 1.27 1.27)))))
+      (pin power_in line (at -2.54 17.78 270) (length 5.08) (name "VS_PLUS" (effects (font (size 1.4 1.4)))) (number "8" (effects (font (size 1.27 1.27)))))
+    )
+  )
+)

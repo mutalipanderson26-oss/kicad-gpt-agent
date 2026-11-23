@@ -1,0 +1,2 @@
+# Used only when generating a plan with OpenAI. Offline conversion uses the standard library.
+langchain-openai==1.1.7

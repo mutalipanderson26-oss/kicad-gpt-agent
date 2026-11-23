@@ -1,0 +1,11 @@
+ERC 报告 (2026-11-22T17:49:45-0800, UTF8 编码)
+
+***** 图纸 /
+[power_pin_not_driven]: 输入电源引脚不受任何输出电源引脚驱动
+    ; error
+    @(58.42 mm, 58.42 mm): Symbol U1 引脚 8 [VS_PLUS, Power input, Line]
+[power_pin_not_driven]: 输入电源引脚不受任何输出电源引脚驱动
+    ; error
+    @(58.42 mm, 93.98 mm): Symbol U1 引脚 5 [VS_MINUS, Power input, Line]
+
+ ** ERC 信息: 2 个错误 2 个警告 0
